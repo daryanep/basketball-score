@@ -1,0 +1,157 @@
+/* 
+======================================================================
+============================RESET=====================================
+======================================================================
+*/
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 
+======================================================================
+============================VARIABELS=================================
+======================================================================
+*/
+
+:root {
+    --color-primary: #ff1500;
+    --color-secondary: #fff;
+    --color-card-bg: #001289;
+    --color-score-bg: #000;
+
+    --transition: 0.3s ease;
+
+    --radius: 12px;
+
+    --container-width: 1120px;
+}
+
+@font-face {
+    font-family: "ScoreFont";
+    src: url(../assets/fonts/CursedTimerUlil-Aznm.ttf);
+}
+
+/* 
+======================================================================
+============================BASE======================================
+======================================================================
+*/
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--color-secondary);
+}
+
+/* 
+======================================================================
+============================LAYOUT====================================
+======================================================================
+*/
+
+.container {
+    width: min(100% - 2rem, var(--container-width));
+    margin-inline: auto;
+
+}
+
+.card {
+    font-family: "ScoreFont";
+    margin: 4rem 0;
+    font-size: 6rem;
+    color: var(--color-primary);
+    background-color: var(--color-card-bg);
+    display: flex;
+    padding: 3rem 2rem;
+    border: 1px solid black;
+}
+
+.card .team p {
+    min-width: 9rem;
+    text-align: center;
+    padding: 1rem;
+    background-color: var(--color-score-bg);
+    margin-bottom: 1rem;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.team {
+    margin-inline: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-reset {
+    font-family: inherit;
+    padding: 0 1rem;
+    background-color: #fff;
+    border: none;
+    height: 2rem;
+}
+
+.btn-reset:hover {
+    background-color: lightgray;
+}
+
+.btn-reset:active {
+    background-color: gray;
+}
+
+.btn-score {
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn-score button {
+    border: none;
+    background-color: #fff;
+    font-family: inherit;
+    padding: 1rem;
+    margin-inline: 5px;
+    transition: var(--transition);
+}
+
+.btn-score button:hover {
+    transition: var(--transition);
+    transform: translateY(-2px);
+}
+
+.btn-score button:active {
+    transition: var(--transition);
+    transform: translateY(0);
+}
+
+span {
+    margin-bottom: 10px;
+    text-align: center;
+    color: #fff;
+    font-size: 2rem;
+}
+
+@media screen and (max-width: 600px) {
+    .card .team p {
+    font-size: 3rem;
+    }
+    
+    .team {
+        margin: 1rem;
+    }
+
+    .card {
+        flex-direction: column;
+    }
+}

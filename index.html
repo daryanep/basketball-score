@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BasketBall | Score</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="card-container">
+        <div class="card">
+          <div class="team">
+						<span id="team1-name" class="">Team 1</span>
+            <p id="team1-el">0</p>
+            <div class="btn-score">
+              <button onclick="add1Team1()">+1</button>
+              <button onclick="add2Team1()">+2</button>
+              <button onclick="add3Team1()">+3</button>
+            </div>
+          </div>
+          <div class="team">
+						<span id="team2-name" class="">Team 2</span>
+            <p id="team2-el">0</p>
+            <div class="btn-score">
+              <button onclick="add1Team2()">+1</button>
+              <button onclick="add2Team2()">+2</button>
+              <button onclick="add3Team2()">+3</button>
+            </div>
+          </div>
+					<button class="btn-reset" onclick="reset()">Reset</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
